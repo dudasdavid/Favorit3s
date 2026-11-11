@@ -771,7 +771,7 @@ class HideableWidget(wx.Frame):
                 return
     
             # \\prestagroup.com\\global was added to handle files and folders from the network drive instead of X:\
-            if item[0:3].lower() in ["c:\\", "x:\\", "t:\\", "k:\\", "m:\\", "q:\\"] or "\\prestagroup.com\\global" in item:
+            if item[0:3].lower() in ["c:\\", "x:\\", "t:\\", "k:\\", "m:\\", "q:\\", "v:\\"] or "\\prestagroup.com\\global" in item:
                 if os.path.isfile(item):
                     linkType = "file"
                     print(f"[INFO] New file {item} was added")
@@ -955,7 +955,7 @@ class HideableWidget(wx.Frame):
         if len(pieces) == 3:        
     
             # analyze link to decide the type
-            if editItem[0:3].lower() in ["c:\\", "x:\\", "t:\\", "k:\\", "m:\\", "q:\\"]:
+            if editItem[0:3].lower() in ["c:\\", "x:\\", "t:\\", "k:\\", "m:\\", "q:\\", "v:\\"]:
                 if os.path.isfile(editItem):
                     linkType = "file"
                     print(f"[INFO] New file {editItem} was changed")
